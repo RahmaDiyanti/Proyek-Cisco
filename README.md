@@ -8,7 +8,7 @@ Topologi tree dipilih karena cocok untuk jaringan berskala menengah dan mudah da
 - Jumlah Server: 2 Unit (Server-PT)
 - Jumlah Hub: 8 Unit (Hub-PT)
 - Jumlah Client: 20 Laptop (Laptop-PT)
-- **Software**: Cisco Packet Tracer 8.x
+- Software: Cisco Packet Tracer 8.x
 
 ## Topologi
 ![Topologi Tree](Topologi Jaringan.png)
