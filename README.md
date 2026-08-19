@@ -11,7 +11,7 @@ Topologi tree dipilih karena cocok untuk jaringan berskala menengah dan mudah da
 - Software: Cisco Packet Tracer 8.x
 
 ## Topologi
-![Topologi Tree](Topologi Jaringan.png)
+![Topologi Tree.(https://github.com/RahmaDiyanti/Proyek-Cisco/blob/main/Topologi%20Jaringan.png)
 
 ## Fitur yang Diimplementasikan
 1.  **Konektivitas Antar Device**: Semua 20 laptop dapat terhubung ke 2 server
